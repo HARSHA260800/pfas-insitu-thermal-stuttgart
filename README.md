@@ -20,4 +20,4 @@ It links ex-situ thermal destruction (500-800 °C, from my thesis) to a field-sc
 - Upwind advection adds numerical dispersion.
 
 ## Tools
-Python, NumPy, Matplotlib, FloPy, MODFLOW 6. Code developed with AI assistance (Claude); scenario and parameters defined by the author.
+Python, NumPy, Matplotlib, FloPy, MODFLOW 6. Code developed with AI assistance (Claude); the author defined the scenario and parameters.
