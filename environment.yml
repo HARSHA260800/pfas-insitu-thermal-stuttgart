@@ -1,0 +1,11 @@
+name: pfas_mf6
+channels:
+  - conda-forge
+dependencies:
+  - numpy
+  - modflow6
+  - scipy
+  - flopy
+  - python=3.11
+  - matplotlib
+prefix: /Users/harshavardhanpojala/miniforge3/envs/pfas_mf6
